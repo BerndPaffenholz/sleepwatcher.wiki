@@ -144,34 +144,32 @@ download on your desktop, i. e. you have the folder
 
 ** Version History
 
-24.12.2002 version 1.0 first public release
+|24.12.2002 | version 1.0 | first public release |
 
-12.01.2003 version 1.0.1 SleepWatcher is now compatible with Mac OS X
-10.1 (SleepWatcher 1.0.1 is compatible with Mac OS X 10.1-10.3)
+|12.01.2003 | version 1.0.1 | SleepWatcher is now compatible with Mac OS X 10.1 (SleepWatcher 1.0.1 is compatible with Mac OS X 10.1-10.3)|
 
-05.05.2005 version 2.0 SleepWatcher evolved to a more general activity
-monitor (SleepWatcher 2.0 is compatible with Mac OS X 10.3-10.4)
+|05.05.2005 | version 2.0 | SleepWatcher evolved to a more general activity monitor (SleepWatcher 2.0 is compatible with Mac OS X 10.3-10.4)|
 
-08.06.2005 version 2.0.1 more robust /etc/rc.sleep and /etc/rc.wakeup
-scripts, installer packages no longer disturb directory permissions
+| 08.06.2005 | version 2.0.1 | more robust /etc/rc.sleep and /etc/rc.wakeup scripts, installer packages no longer disturb directory permissions|
 
-31.12.2005 version 2.0.2 added -E option to execute a command when the display undims without having slept before, =/etc/rc.sleep= and =/etc/rc.wakup= now only execute sleep or wakeup scripts of userscurrently logged in
+| 31.12.2005 | version 2.0.2 | added -E option to execute a command when the display undims without having slept before, =/etc/rc.sleep= and =/etc/rc.wakup= now only execute sleep or wakeup scripts of userscurrently logged in |
 
-07.01.2006 version 2.0.3 Mac OS X 10.3 compatibility was broken in version 2.0.2
+| 07.01.2006 | version 2.0.3 | Mac OS X 10.3 compatibility was broken in version 2.0.2 |
 
-28.04.2006 version 2.0.4 SleepWatcher is now a Universal binary, =/etc/rc.sleep= and =/etc/rc.wakeup= now handle user names with more than eight characters correctly
+| 28.04.2006 | version 2.0.4 | SleepWatcher is now a Universal binary, =/etc/rc.sleep= and =/etc/rc.wakeup= now handle user names with more than eight characters correctly |
 
-02.11.2007 version 2.0.5 SleepWatcher is now compatible with Mac OS X 10.5
+| 02.11.2007 | version 2.0.5 | SleepWatcher is now compatible with Mac OS X 10.5 |
 
-02.04.2010 version 2.1 added -b -r, -P and -U options; removed the installer packages and switched to launchd for starting SleepWatcher (SleepWatcher 2.1 runs with Mac OS X 10.5 or 10.6)
+| 02.04.2010 | version 2.1 | added -b -r, -P and -U options; removed the installer packages and switched to launchd for starting SleepWatcher (SleepWatcher 2.1 runs with Mac OS X 10.5 or 10.6) |
 
-06.02.2011 version 2.1.1 fixed a bug in argument parsing (when using only the -P or -U option, SleepWatcher 2.1 complained about „no useful options“); now the idle timer (for the -t -i option) is reset when the Mac wakes up, so the idle command is executed even when the wakeup took place without user interactivity (scheduled wakeup or Wake On LAN)
+| 06.02.2011 | version 2.1.1 | fixed a bug in argument parsing (when using only the -P or -U option, SleepWatcher 2.1 complained about „no useful options“); now the idle timer (for the -t -i option) is reset when the Mac wakes up, so the idle command is executed even when the wakeup took place without user interactivity (scheduled wakeup or Wake On LAN) |
 
-25.07.2011 version 2.1.2 removes the syslog warning „IOHIDDeviceRegisterInputValueCallback called with a null context“ that appears with Mac OS X 10.7
+| 25.07.2011 | version 2.1.2 | removes the syslog warning „IOHIDDeviceRegisterInputValueCallback called with a null context“ that appears with Mac OS X 10.7 |
 
-28.08.2011 version 2.2 added the -c and -R options; improved specification of the command line syntax for SleepWatcher
+| 28.08.2011 | version 2.2 | added the -c and -R options; improved specification of the command line syntax for SleepWatcher |
 
-19.04.2019 version 2.2.1 SleepWatcher now has a 64-bit executable. With the -b -r option, the resumecommand is no longer executed repeatedly when it takes a longer time (in the order of the -b break duration) to run. Added quotes in the su command of rc.sleep and rc.wakeup to handle home directories with spaces correctly.
+| 19.04.2019 | version 2.2.1 | SleepWatcher now has a 64-bit executable. With the -b -r option, the resumecommand is no longer executed repeatedly when it takes a longer time (in the order of the -b break duration) to run. Added quotes in the su command of rc.sleep and rc.wakeup to handle home directories with spaces correctly. |
+
 
 Copyright (C) 2002-2019 Bernhard Baehr (bernhard.baehr@gmx.de)
 
