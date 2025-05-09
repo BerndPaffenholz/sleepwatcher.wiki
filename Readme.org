@@ -25,28 +25,28 @@ SleepWatcher 2.2.1 download on your desktop, i. e. you have the folder
 ~/Desktop/sleepwatcher_2.2.1/ReadMe.rtf.
 
 1. Kill the running daemon and remove the old startup item:
-
-=$ sudo killall sleepwatcher=
-
-=$ sudo rm -rf /Library/StartupItems/SleepWatcher=
+ #+BEGIN_EXAMPLE
+ $ sudo killall sleepwatcher
+ $ sudo rm -rf /Library/StartupItems/SleepWatcher
+ #+END_EXAMPLE
 
 2. Copy the new binary and man page:
-
-=$ sudo cp ~/Desktop/sleepwatcher_2.2.1/sleepwatcher /usr/local/sbin=
-
-=$ sudo cp ~/Desktop/sleepwatcher_2.2.1/sleepwatcher.8 /usr/local/share/man/man8=
+ #+BEGIN_EXAMPLE
+ $ sudo cp ~/Desktop/sleepwatcher_2.2.1/sleepwatcher /usr/local/sbin
+ $ sudo cp ~/Desktop/sleepwatcher_2.2.1/sleepwatcher.8 /usr/local/share/man/man8
+ #+END_EXAMPLE
 
 3. Copy the launchd agent configuration and the updated rc scripts (when you have modified them, compare your version and the new one and update them as required):
+ #+BEGIN_EXAMPLE
+ $ sudo cp ~/Desktop/sleepwatcher_2.2.1/config/de.bernhard-baehr.sleepwatcher-20compatibility.plist /Library/LaunchDaemons/de.bernhard-baehr.sleepwatcher.plist
+ $ sudo cp ~/Desktop/sleepwatcher_2.2.1/config/rc.* /etc
+ #+END_EXAMPLE
 
-=$ sudo cp ~/Desktop/sleepwatcher_2.2.1/config/de.bernhard-baehr.sleepwatcher-20compatibility.plist /Library/LaunchDaemons/de.bernhard-baehr.sleepwatcher.plist=
+4. Load the launchd agent configuration, this starts the SleepWatcher daemon:
 
-=$ sudo cp ~/Desktop/sleepwatcher_2.2.1/config/rc.* /etc=
-
-4. Load the launchd agent configuration, this starts the SleepWatcher
-daemon:
-
-$ sudo launchctl load
-/Library/LaunchDaemons/de.bernhard-baehr.sleepwatcher.plist
+ #+BEGIN_EXAMPLE
+ $ sudo launchctl load /Library/LaunchDaemons/de.bernhard-baehr.sleepwatcher.plist
+ #+END_EXAMPLE
 
 Now SleepWatcher runs again in an environment that matches the version
 2.0 environment: users of the Mac can create executable files .sleep and
