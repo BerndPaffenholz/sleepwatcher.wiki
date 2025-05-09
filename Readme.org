@@ -171,7 +171,7 @@ download on your desktop, i. e. you have the folder
 | 19.04.2019 | version 2.2.1 | SleepWatcher now has a 64-bit executable. With the -b -r option, the resumecommand is no longer executed repeatedly when it takes a longer time (in the order of the -b break duration) to run. Added quotes in the su command of rc.sleep and rc.wakeup to handle home directories with spaces correctly. |
 
 
-Copyright (C) 2002-2019 Bernhard Baehr (bernhard.baehr@gmx.de)
+Copyright (C) 2002-2019 [[mailto:bernhard.baehr@gmx.de][Bernhard Baehr]]
 
 This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 3 of the License, or (at your option) any later version.
 
